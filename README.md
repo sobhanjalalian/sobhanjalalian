@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.gif" alt="Sobhan Jalalian. A resting knight in black armour among red poppies." width="100%"></p>
+<p align="center"><img src="assets/banner.gif" alt="Sobhan Jalalian. A rider in front of a red moon, above dark waves." width="100%"></p>
 
 ```python
 me = {
@@ -10,6 +10,10 @@ me = {
     "currently":  BUILDING_AI_AGENTS_FOR_ECOMMERCE,
 }
 ```
+
+[![Telegram](https://img.shields.io/badge/Telegram-1c2027?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/sobhanjalalian)
+[![Kaggle](https://img.shields.io/badge/Kaggle-1c2027?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/sobhanjalalian)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-1c2027?style=for-the-badge&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/sobhanjl)
 
 ![Python](https://img.shields.io/badge/Python-1c2027?style=for-the-badge&logo=python&logoColor=4B8BBE)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1c2027?style=for-the-badge&logo=fastapi&logoColor=009688)
