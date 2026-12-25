@@ -1,19 +1,25 @@
-<img src="assets/header.gif" alt="Sobhan Jalalian. I untangle messy data into clear decisions." width="100%">
+<p align="center"><img src="assets/banner.svg" alt="Sobhan Jalalian" width="100%"></p>
+
+$$\textit{Astrolabe star map: } r = R \tan \frac{90^\circ - \delta}{2}$$
 
 ```python
-sobhan = {
-    "building":  "E-commerce Desk, for brands on three marketplaces",
-    "works_on":  ["AI agents", "data products", "web panels"],
-    "tools":     ["Python", "FastAPI", "React", "scikit-learn", "SQL", "Docker"],
-    "studies":   "Engineering, Azad University",
-    "rule":      "If a number has no source, it does not go on the screen.",
+me = {
+    "name":       "Sobhan Jalalian",
+    "university": "Azad University, Engineering",
+    "works_on":   ["AI agents", "data products", "web panels"],
+    "studied":    ["machine learning", "computer vision", "NLP", "reinforcement learning"],
+    "quote":      "If a number has no source, it does not go on the screen.",
+    "currently":  BUILDING_AI_AGENTS_FOR_ECOMMERCE,
 }
 ```
 
-## Now building
+![Python](https://img.shields.io/badge/Python-1c2027?style=for-the-badge&logo=python&logoColor=4B8BBE)
+![FastAPI](https://img.shields.io/badge/FastAPI-1c2027?style=for-the-badge&logo=fastapi&logoColor=009688)
+![React](https://img.shields.io/badge/React-1c2027?style=for-the-badge&logo=react&logoColor=61DAFB)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1c2027?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![pandas](https://img.shields.io/badge/pandas-1c2027?style=for-the-badge&logo=pandas&logoColor=E70488)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1c2027?style=for-the-badge&logo=postgresql&logoColor=6D9BD1)
+![Docker](https://img.shields.io/badge/Docker-1c2027?style=for-the-badge&logo=docker&logoColor=2496ED)
+![n8n](https://img.shields.io/badge/n8n-1c2027?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 
-<a href="https://github.com/sobhanjalalian/ecommerce-desk"><img src="assets/ecommerce-desk.png" alt="E-commerce Desk. Three stores, one clear next step." width="100%"></a>
-
-**[E-commerce Desk](https://github.com/sobhanjalalian/ecommerce-desk)** puts a brand's Digikala, Okala and Snapp Market accounts on one screen, ranks the day's problems by estimated loss and drafts the next step with its evidence. The manager decides.
-
-Want to see it? [Ask for a demo](https://github.com/sobhanjalalian/ecommerce-desk/issues/new?template=access-request.yml).
+![Profile views](https://komarev.com/ghpvc/?username=sobhanjalalian&style=for-the-badge&label=PROFILE+VIEWS&color=5b6068)
