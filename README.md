@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.jpg" alt="Sobhan Jalalian. A knight resting among red flowers with a sleeping ginger cat." width="100%"></p>
+<p align="center"><img src="assets/banner.jpg" alt="Sobhan Jalalian. A knight and a sleeping ginger cat under a tree, with a castle beyond the meadow." width="100%"></p>
 
 ```python
 me = {
