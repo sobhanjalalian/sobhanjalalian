@@ -7,7 +7,7 @@ me = {
     "works_on":   ["AI agents", "data products", "web panels"],
     "studied":    ["machine learning", "computer vision", "NLP", "reinforcement learning"],
     "quote":      "If a number has no source, it does not go on the screen.",
-    "currently":  BUILDING_AI_AGENTS_FOR_ECOMMERCE,
+    "currently":  BUILDING_AI_AGENTS,
 }
 ```
 
