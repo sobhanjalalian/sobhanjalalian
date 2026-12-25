@@ -1,6 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Sobhan Jalalian" width="100%"></p>
-
-$$\textit{Astrolabe star map: } r = R \tan \frac{90^\circ - \delta}{2}$$
+<p align="center"><img src="assets/banner.jpg" alt="Sobhan Jalalian. A knight resting among red flowers with a sleeping ginger cat." width="100%"></p>
 
 ```python
 me = {
